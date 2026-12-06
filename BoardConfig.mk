@@ -45,7 +45,7 @@ TARGET_NO_RADIOIMAGE := true
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_KERNEL_BASE := 0x10000000
 BOARD_KERNEL_PAGESIZE := 2048
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive androidboot.hardware=exynos7904
+BOARD_KERNEL_CMDLINE += buildvariant=eng
 BOARD_INCLUDE_RECOVERY_DTBO := true
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/recovery_dtbo
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/Image
@@ -53,7 +53,7 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 67108864
 
 # mkbootimg arguments
 BOARD_BOOTIMG_HEADER_VERSION := 1
-BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --board SRPSF26A004RU
+BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --second_offset 0x00f00000 --tags_offset 0x00000100 --board SRPSA16C003KU --os_version 16.1.0 --os_patch_level 2099-12
 
 # Platform
 BOARD_VENDOR := samsung
