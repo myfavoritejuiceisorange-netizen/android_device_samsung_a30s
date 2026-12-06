@@ -51,7 +51,8 @@ BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/recovery_dtbo
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/Image.gz
 
 # mkbootimg arguments
-BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --header_version 1 --board SRPSF26A004RU
+BOARD_BOOTIMG_HEADER_VERSION := 1
+BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --board SRPSF26A004RU
 
 # Platform
 BOARD_VENDOR := samsung
@@ -80,10 +81,8 @@ TARGET_RECOVERY_PIXEL_FORMAT := "ABGR_8888"
 PRODUCT_FULL_TREBLE_OVERRIDE := false
 
 # VNDK
-BOARD_VNDK_VERSION := current
 
 # TWRP specific build flags
-RECOVERY_VARIANT := twrp
 TW_THEME := portrait_hdpi
 RECOVERY_SDCARD_ON_DATA := true
 # Do not set up legacy properties
