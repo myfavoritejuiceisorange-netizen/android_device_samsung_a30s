@@ -26,7 +26,7 @@ $(call inherit-product, vendor/twrp/config/common.mk)
 
 ## Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := a30s
-PRODUCT_NAME := omni_a30s
+PRODUCT_NAME := twrp_a30s
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Galaxy A30s
 PRODUCT_MANUFACTURER := Samsung
